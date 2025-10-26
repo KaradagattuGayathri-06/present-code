@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bug-Finding AI Agent</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/esprima@4.0.1/dist/esprima.min.js"></script>
+</head>
+<body>
+
+<h1>🤖 Bug-Finding AI Agent for Simple Codebases</h1>
+
+<textarea id="codeInput" placeholder="Paste JS/Python code here..."></textarea>
+
+<div class="buttons">
+  <button id="localCheck">Local Agent Scan</button>
+  <button id="aiCheck">AI Agent Scan</button>
+  <button id="applyFix">Apply Fixes</button>
+</div>
+
+<h3>Findings</h3>
+<div id="result"></div>
+
+<h3>AI Fixed Code</h3>
+<textarea id="fixedCode" readonly></textarea>
+
+<script src="agent.js"></script>
+
+</body>
+</html>
